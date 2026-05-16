@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orchid Pink+ - Bunga Anggrek Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-flower-tulip"></i> Orchid Pink+</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <a href="#" class="notification-icon" id="notificationBtn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-count">2</span>
+                    </a>
+                    <a href="#" class="search-icon" id="searchBtn"><i class="fas fa-search"></i></a>
+                    <a href="#" class="cart-icon" id="cartBtn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></a>
+                </div>
+                <div class="hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Temukan Bunga Anggrek Pilihanmu dengan <span class="highlight">Sentuhan Pink+</span></h1>
+            <p class="hero-subtitle">Keindahan alami yang mekar penuh cinta dan kelembutan</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">Belanja Sekarang</a>
+                <a href="#about" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-flower"></div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Pilih Kategori Favoritmu</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="dendrobium">
+                    <div class="category-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Dendrobium</h3><p>Anggrek elegan nan anggun</p>
+                </div>
+                <div class="category-card" data-category="bulan">
+                    <div class="category-icon"><i class="fas fa-moon"></i></div>
+                    <h3>Bulan</h3><p>Pesona bulan yang memikat</p>
+                </div>
+                <div class="category-card" data-category="kalimantan">
+                    <div class="category-icon"><i class="fas fa-mountain"></i></div>
+                    <h3>Bulan Kalimantan</h3><p>Keunikan dari Borneo</p>
+                </div>
+                <div class="category-card" data-category="selop">
+                    <div class="category-icon"><i class="fas fa-shoe-prints"></i></div>
+                    <h3>Selop</h3><p>Cantik seperti sepatu kaca</p>
+                </div>
+                <div class="category-card" data-category="cattleya">
+                    <div class="category-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Cattleya</h3><p>Ratu anggrek yang megah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Orchid Pink+</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Menyampaikan pesan yang tak terucapkan melalui keindahan anggrek yang bercerita</h3>
+                    <p>Menghadirkan kebahagiaan dan apresiasi melalui kualitas bunga terbaik yang mekar lebih lama dan berkesan di hati. Setiap kelopak anggrek kami dipilih dengan cinta untuk menyampaikan perasaan terdalam Anda.</p>
+                    <div class="about-buttons">
+                        <a href="#shop" class="btn btn-primary">Belanja Sekarang</a>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1587059396493-7370989bc8b9?w=500" alt="About Orchid Pink">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="shop" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Semua Koleksi Anggrek</h2>
+                <div class="filters">
+                    <select id="categoryFilter">
+                        <option value="all">Semua Kategori</option>
+                        <option value="dendrobium">Dendrobium</option>
+                        <option value="bulan">Bulan</option>
+                        <option value="kalimantan">Bulan Kalimantan</option>
+                        <option value="selop">Selop</option>
+                        <option value="cattleya">Cattleya</option>
+                    </select>
+                    <input type="range" id="priceFilter" min="0" max="500000" value="500000">
+                    <span id="priceValue">Rp 500.000</span>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- SEMUA 15 PRODUK -->
+                <div class="product-card" data-category="dendrobium" data-price="189000">
+                    <div class="product-image"><img src="anggrek_dendrobium.jpg" alt="Dendrobium Pink" onerror="this.src='https://images.unsplash.com/photo-1587059396493-7370989bc8b9?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Dendrobium Pink Bliss</h3>
+                        <div class="price">Rp 189.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="dendrobium" data-price="225000">
+                    <div class="product-image"><img src="anggrek_dendrobium.jpg" alt="Dendrobium White" onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Dendrobium White Pearl</h3>
+                        <div class="price">Rp 225.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="bulan" data-price="199000">
+                    <div class="product-image"><img src="anggrek_bulan.jpg" alt="Bulan Lavender" onerror="this.src='https://images.unsplash.com/photo-1611866385105-0a3ad7cb18c0?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Anggrek Bulan Lavender</h3>
+                        <div class="price">Rp 199.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="bulan" data-price="245000">
+                    <div class="product-image"><img src="anggrek_bulan.jpg" alt="Bulan Rose" onerror="this.src='https://images.unsplash.com/photo-1587059396493-7370989bc8b9?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Anggrek Bulan Rose Gold</h3>
+                        <div class="price">Rp 245.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="kalimantan" data-price="299000">
+                    <div class="product-image"><img src="anggrek_bulankalimanatan.jpg" alt="Bulan Kalimantan" onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Bulan Kalimantan Borneo</h3>
+                        <div class="price">Rp 299.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="kalimantan" data-price="350000">
+                    <div class="product-image"><img src="anggrek_bulankalimanatan.jpg" alt="Bulan Kalimantan Premium" onerror="this.src='https://images.unsplash.com/photo-1611866385105-0a3ad7cb18c0?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Bulan Kalimantan Premium</h3>
+                        <div class="price">Rp 350.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="selop" data-price="279000">
+                    <div class="product-image"><img src="anggrek_selop.jpg" alt="Selop Pink" onerror="this.src='https://images.unsplash.com/photo-1587059396493-7370989bc8b9?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Anggrek Selop Pink Fairy</h3>
+                        <div class="price">Rp 279.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="selop" data-price="325000">
+                    <div class="product-image"><img src="anggrek_selop.jpg" alt="Selop White" onerror="this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Anggrek Selop White Elegance</h3>
+                        <div class="price">Rp 325.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="cattleya" data-price="399000">
+                    <div class="product-image"><img src="https://images.unsplash.com/photo-1611866385105-0a3ad7cb18c0?w=400" alt="Cattleya Queen" onerror="this.src='https://images.unsplash.com/photo-1611866385105-0a3ad7cb18c0?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Cattleya Golden Queen</h3>
+                        <div class="price">Rp 399.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+                <div class="product-card" data-category="cattleya" data-price="450000">
+                    <div class="product-image"><img src="https://images.unsplash.com/photo-1611866385105-0a3ad7cb18c0?w=400" alt="Cattleya Royal" onerror="this.src='https://images.unsplash.com/photo-1611866385105-0a3ad7cb18c0?w=400'"><div class="product-overlay"><a href="#" class="quick-view">Lihat Detail</a></div></div>
+                    <div class="product-info">
+                        <h3>Cattleya Royal Purple</h3>
+                        <div class="price">Rp 450.000</div>
+                        <button class="add-to-cart">+ Keranjang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">Paket Spesial Orchid Pink+</h2>
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Paket Pemula Anti-Gagal</h3>
+                    <p>Berisi Dendrobium dan Anggrek Bulan. Tambahkan selebaran kecil berisi tips penyiraman agar mereka merasa percaya diri merawatnya.</p>
+                    <div class="blog-price">Rp 399.000 <span>-20%</span></div>
+                    <button class="buy-package">Beli Paket</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-icon"><i class="fas fa-mountain"></i></div>
+                    <h3>Duo Eksotis Borneo</h3>
+                    <p>Fokus pada Bulan Kalimantan dan Anggrek Selop. Ini akan menarik minat para kolektor yang mencari tanaman dengan karakter unik.</p>
+                    <div class="blog-price">Rp 599.000 <span>-15%</span></div>
+                    <button class="buy-package">Beli Paket</button>
+                </div>
+                <div class="blog-card">
+                    <div class="blog-icon"><i class="fas fa-crown"></i></div>
+                    <h3>Paket Sultan Mewah</h3>
+                    <p>Menampilkan Cattleya sebagai bintang utama. Bisa ditambah pot keramik cantik untuk kesan eksklusif sebagai hadiah.</p>
+                    <div class="blog-price">Rp 899.000 <span>-25%</span></div>
+                    <button class="buy-package">Beli Paket</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Apa Kata Pelanggan Kami</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Bunga anggreknya cantik banget! Tahan lama dan wanginya enak. Packaging-nya juga pink dan cute sesuai ekspektasi!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=60&h=60&fit=crop&crop=face" alt="Rina">
+                        <div><h4>Rina S.</h4><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Pilihan anggreknya lengkap, kualitas premium. Pengiriman cepat dan bunga sampai dalam kondisi sempurna!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="Lia">
+                        <div><h4>Lia M.</h4><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section class="promo">
+        <div class="container">
+            <div class="promo-content">
+                <h2><i class="fas fa-gift"></i> Promo Spesial!</h2>
+                <p>Diskon 20% untuk pembelian 3 pot anggrek atau lebih!</p>
+                <a href="#shop" class="btn btn-primary">Belanja Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-flower-tulip"></i> Orchid Pink+</h3>
+                    <p>Menyampaikan pesan yang tak terucapkan melalui keindahan anggrek yang bercerita.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontak</h4>
+                    <p><i class="fas fa-envelope"></i> hello@orchidpink.com</p>
+                    <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/6281234567890" style="color:white;">Chat WhatsApp</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Orchid Pink+. All rights reserved. Made with <i class="fas fa-heart"></i> for flower lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- POPUPS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+      
